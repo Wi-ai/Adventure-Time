@@ -14,6 +14,7 @@ This project was made with godot4.7 and the language is GDScript.
 I used assets from itch.io
 Assets Link: https://pixel-boy.itch.io/ninja-adventure-asset-pack
 
+
 ## Here’s How to run the Project :)
 Yuo can try the demo at itch.io 
 Demo Link: https://itch.io/embed-upload/19814547?color=333333
@@ -33,4 +34,5 @@ Use:
 "Q" - Attack with Left Hand
 "E" - Attack with Right Hand
 
-​
+​## AI involvement
+THis project used zero AI involvement.
