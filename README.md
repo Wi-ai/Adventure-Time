@@ -19,6 +19,10 @@ Assets Link: https://pixel-boy.itch.io/ninja-adventure-asset-pack
 Yuo can try the demo at itch.io 
 Demo Link: https://itch.io/embed-upload/19814547?color=333333
 
+## AI involvement
+
+THis project used zero AI involvement.
+
 ## ​Controls 
 
 Use: 
@@ -34,5 +38,4 @@ Use:
 "Q" - Attack with Left Hand
 "E" - Attack with Right Hand
 
-​## AI involvement
-THis project used zero AI involvement.
+
